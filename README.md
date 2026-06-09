@@ -4,7 +4,7 @@
 
 ---
 
-I build fast, secure, and tightly engineered web experiences. My background spans frontend performance, full-stack architecture, and offensive cybersecurity. Which means I think about what I'm building *and* how it breaks.
+I build fast, secure, and tightly engineered web experiences. My background spans frontend performance, full-stack architecture, and a sprinkle of offensive cybersecurity. Which means I think about what I'm building *and* how it breaks.
 
 ---
 
