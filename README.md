@@ -31,3 +31,5 @@ I build fast, secure, and tightly engineered web experiences. My background span
 ## A Bit More
 
 Outside of code, I've been going deep on **aroma chemicals** which are the molecular building blocks behind fragrance. Less lifestyle, more the actual compounds: diffusion behavior, tenacity curves, concentration thresholds.
+
+![Pomelo Stats](./pomelo-stats.svg)
